@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Kenyan Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Banner with Background Video -->
+    <header class="banner" id="home">
+        <video autoplay muted loop class="banner-video">
+            <source src="as.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="overlay"></div>
+        <div class="banner-content">
+            <h1>Welcome to Hotel Kenyan</h1>
+            <p>Savor the Essence of Kenyan Hospitality</p>
+            <a href="#menu" class="explore-btn">Explore Menu</a>
+            <a href="#" class="reserve-btn" onclick="openModal()">Reserve a Table</a>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Hotel Kenyan</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <h2>Our Kenyan Menu</h2>
+        <div class="menu-grid">
+            <!-- Menu Item 1 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1598188306155-7ebcfb253897?q=80&w=2069&auto=format&fit=crop" alt="Ugali and Sukuma Wiki">
+                <h3>Ugali & Sukuma Wiki</h3>
+                <p>Traditional maize meal served with sautéed collard greens flavored with onions and tomatoes.</p>
+                <span>KSh 350</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Menu Item 2 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1603046891913-8a3878f679e7?q=80&w=2070&auto=format&fit=crop" alt="Nyama Choma">
+                <h3>Nyama Choma</h3>
+                <p>Grilled goat meat seasoned with Kenyan spices, served with kachumbari.</p>
+                <span>KSh 700</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Menu Item 3 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1667820436767-2e63d11138ce?q=80&w=2070&auto=format&fit=crop" alt="Chapati">
+                <h3>Chapati & Stew</h3>
+                <p>Soft flatbread served with beef or chicken stew cooked with aromatic spices.</p>
+                <span>KSh 400</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Menu Item 4 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1604329759328-7d6854a7a664?q=80&w=2070&auto=format&fit=crop" alt="Pilau">
+                <h3>Pilau</h3>
+                <p>Spiced rice cooked with beef or chicken, a coastal favorite with a fragrant aroma.</p>
+                <span>KSh 500</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Menu Item 5 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1602574189529-9b65e4f8c0e9?q=80&w=2070&auto=format&fit=crop" alt="Mandazi">
+                <h3>Mandazi</h3>
+                <p>Sweet, deep-fried doughnuts, perfect for breakfast or tea time.</p>
+                <span>KSh 150</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Menu Item 6 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop" alt="Kuku Paka">
+                <h3>Kuku Paka</h3>
+                <p>Coconut chicken curry with coastal spices, served with rice or chapati.</p>
+                <span>KSh 600</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2>Our Culinary Journey</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop" alt="Dish 1"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1603046891913-8a3878f679e7?q=80&w=2070&auto=format&fit=crop" alt="Dish 2"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1667820436767-2e63d11138ce?q=80&w=2070&auto=format&fit=crop" alt="Dish 3"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1604329759328-7d6854a7a664?q=80&w=2070&auto=format&fit=crop" alt="Dish 4"></div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <h2>About Hotel Kenyan</h2>
+        <div class="about-content">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop" alt="Hotel Interior">
+            <div class="about-text">
+                <p>Welcome to Hotel Kenyan, where tradition meets luxury. Nestled in the heart of Nairobi, we offer an authentic Kenyan dining experience with flavors that tell the story of our rich culture. From the sizzling Nyama Choma to the comforting Ugali and Sukuma Wiki, our menu is crafted with love and the freshest ingredients.</p>
+                <p>Our hotel also provides a serene ambiance for relaxation, cultural events, and memorable celebrations. Join us for a taste of Kenya like never before!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-section">
+        <h2>Upcoming Events</h2>
+        <div class="events-grid">
+            <div class="event-item">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=2070&auto=format&fit=crop" alt="Cultural Night">
+                <h3>Cultural Night</h3>
+                <p>Join us for an evening of Kenyan music, dance, and food on December 15th, 2025.</p>
+                <a href="#" class="event-btn">Learn More</a>
+            </div>
+            <div class="event-item">
+                <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=2070&auto=format&fit=crop" alt="Chef's Special">
+                <h3>Chef's Special Tasting</h3>
+                <p>Experience a curated tasting menu by our head chef on January 10th, 2026.</p>
+                <a href="#" class="event-btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <div class="contact-content">
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p><strong>Phone:</strong> +254 123 456 789</p>
+                <p><strong>Email:</strong> info@hotelkenyan.com</p>
+                <p><strong>Address:</strong> 123 Nairobi Road, Nairobi, Kenya</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Modal -->
+    <div id="reserveModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">×</span>
+            <h2>Reserve a Table</h2>
+            <form id="reserveForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="date" required>
+                <input type="time" required>
+                <input type="number" placeholder="Number of Guests" min="1" required>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" onclick="scrollToTop()">↑</button>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
+                <a href="#events">Events</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=50&auto=format&fit=crop" alt="Facebook"></a>
+                <a href="#"><img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?q=80&w=50&auto=format&fit=crop" alt="Twitter"></a>
+                <a href="#"><img src="https://images.unsplash.com/photo-1611162618071-b5a03dinb2e6?q=80&w=50&auto=format&fit=crop" alt="Instagram"></a>
+            </div>
+            <p>© 2025 Hotel Kenyan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
